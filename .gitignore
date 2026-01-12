@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# RAG / Vector DB data
+chroma_db/
+data/
+
+# Uploaded files
+*.pdf
+*.docx
+*.txt
+
+# Environment variables
+.env
+.env.*
+
+# Model cache
+.cache/
